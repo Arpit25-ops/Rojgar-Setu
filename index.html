@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Village Labour Network</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="bg-blue-700 text-white p-5 shadow-lg">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Village Labour Network</h1>
+      <div class="space-x-3">
+        <button class="bg-white text-blue-700 px-4 py-2 rounded-lg font-semibold">Login</button>
+        <button class="bg-yellow-400 text-black px-4 py-2 rounded-lg font-semibold">Register</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="bg-blue-600 text-white py-16">
+    <div class="max-w-5xl mx-auto text-center px-4">
+      <h2 class="text-4xl font-bold mb-4">Find Skilled Workers in Your Village</h2>
+      <p class="text-lg mb-8">
+        Search workers by State, City, Village and Skill Category.
+      </p>
+
+      <div class="grid md:grid-cols-4 gap-4">
+        <select class="p-3 rounded-lg text-black">
+          <option>Select State</option>
+          <option>Jammu & Kashmir</option>
+        </select>
+
+        <select class="p-3 rounded-lg text-black">
+          <option>Select City</option>
+          <option>Srinagar</option>
+        </select>
+
+        <select class="p-3 rounded-lg text-black">
+          <option>Select Village</option>
+          <option>Example Village</option>
+        </select>
+
+        <select class="p-3 rounded-lg text-black">
+          <option>Select Skill</option>
+          <option>Labour</option>
+          <option>Raj Mistri</option>
+          <option>Electrician</option>
+          <option>Plumber</option>
+          <option>Painter</option>
+        </select>
+      </div>
+
+      <button class="mt-6 bg-yellow-400 text-black px-8 py-3 rounded-lg text-lg font-bold">
+        Search Workers
+      </button>
+    </div>
+  </section>
+
+  <!-- Dashboard Tabs -->
+  <section class="max-w-7xl mx-auto py-12 px-4">
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <!-- Worker Tab -->
+      <div class="bg-white rounded-2xl shadow-lg p-6">
+        <h3 class="text-2xl font-bold text-blue-700 mb-4">Workers</h3>
+        <p class="mb-3">Register skills and manage availability.</p>
+
+        <ul class="space-y-2">
+          <li>✔ Worker Registration</li>
+          <li>✔ Availability Status</li>
+          <li>✔ Skill Categories</li>
+          <li>✔ Daily Rates</li>
+          <li>✔ WhatsApp Contact</li>
+        </ul>
+
+        <button class="mt-6 bg-blue-700 text-white px-5 py-2 rounded-lg">
+          Open Worker Panel
+        </button>
+      </div>
+
+      <!-- Customer Tab -->
+      <div class="bg-white rounded-2xl shadow-lg p-6">
+        <h3 class="text-2xl font-bold text-green-700 mb-4">Customers</h3>
+        <p class="mb-3">Book workers easily.</p>
+
+        <ul class="space-y-2">
+          <li>✔ Search by Village</li>
+          <li>✔ Book Workers</li>
+          <li>✔ Call & WhatsApp</li>
+          <li>✔ Reviews & Ratings</li>
+          <li>✔ Emergency Booking</li>
+        </ul>
+
+        <button class="mt-6 bg-green-700 text-white px-5 py-2 rounded-lg">
+          Open Customer Panel
+        </button>
+      </div>
+
+      <!-- Admin Tab -->
+      <div class="bg-white rounded-2xl shadow-lg p-6">
+        <h3 class="text-2xl font-bold text-red-700 mb-4">Admin</h3>
+        <p class="mb-3">Manage the full system.</p>
+
+        <ul class="space-y-2">
+          <li>✔ Manage Workers</li>
+          <li>✔ Village Analytics</li>
+          <li>✔ Skill Management</li>
+          <li>✔ Worker Approval</li>
+          <li>✔ Live Dashboard</li>
+        </ul>
+
+        <button class="mt-6 bg-red-700 text-white px-5 py-2 rounded-lg">
+          Open Admin Panel
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Worker Cards -->
+  <section class="max-w-7xl mx-auto py-10 px-4">
+    <h2 class="text-3xl font-bold mb-8 text-center">Available Workers</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+
+      <div class="bg-white rounded-2xl shadow-lg p-5">
+        <h3 class="text-xl font-bold">Raju Kumar</h3>
+        <p class="text-gray-600">Raj Mistri</p>
+        <p class="mt-2">₹900/day</p>
+        <p class="text-green-600 font-bold mt-2">Available Now</p>
+
+        <div class="mt-5 flex gap-3">
+          <a href="tel:+911234567890" class="bg-blue-700 text-white px-4 py-2 rounded-lg">
+            Call
+          </a>
+
+          <a href="https://wa.me/911234567890" class="bg-green-600 text-white px-4 py-2 rounded-lg">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg p-5">
+        <h3 class="text-xl font-bold">Imran Ali</h3>
+        <p class="text-gray-600">Electrician</p>
+        <p class="mt-2">₹1200/day</p>
+        <p class="text-green-600 font-bold mt-2">Available Now</p>
+
+        <div class="mt-5 flex gap-3">
+          <a href="tel:+911234567891" class="bg-blue-700 text-white px-4 py-2 rounded-lg">
+            Call
+          </a>
+
+          <a href="https://wa.me/911234567891" class="bg-green-600 text-white px-4 py-2 rounded-lg">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-lg p-5">
+        <h3 class="text-xl font-bold">Aman Singh</h3>
+        <p class="text-gray-600">Labour</p>
+        <p class="mt-2">₹700/day</p>
+        <p class="text-red-600 font-bold mt-2">Busy</p>
+
+        <div class="mt-5 flex gap-3">
+          <a href="tel:+911234567892" class="bg-blue-700 text-white px-4 py-2 rounded-lg">
+            Call
+          </a>
+
+          <a href="https://wa.me/911234567892" class="bg-green-600 text-white px-4 py-2 rounded-lg">
+            WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black text-white py-8 mt-10">
+    <div class="max-w-7xl mx-auto text-center">
+      <h3 class="text-2xl font-bold">Village Labour Network</h3>
+      <p class="mt-3 text-gray-400">
+        Connecting Villages with Skilled Workers
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
